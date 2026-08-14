@@ -1,0 +1,26 @@
+# Raw source data
+data/raw/
+*.xlsx
+
+# Large generated datasets
+data/exports/online_retail_bigquery.csv
+data/exports/online_retail_clean.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+*.tmp
+~$*
+# Duplicate Power BI files in project root
+/RetailPulse_Executive_Dashboard_Final.pbix
+/RetailPulse_Executive_Dashboard_v1.pbix
+# Duplicate Power BI files inside data
+/data/*.pbix
