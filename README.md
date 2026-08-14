@@ -114,11 +114,8 @@ RetailPulse-Customer-Sales-Analytics/
 ├── .gitignore
 ├── project_brief.md
 └── README.md
+```
 
-
-continue with:
-
-```markdown
 ## Data limitations
 
 - Revenue is calculated from quantity multiplied by unit price.
